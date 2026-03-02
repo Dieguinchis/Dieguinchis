@@ -36,15 +36,6 @@ Soy un **Desarrollador Frontend** apasionado por la creación de aplicaciones e 
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dieguinchis&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dieguinchis&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</div>
-
----
-
 <div align="center">
   <h3>¡Conectemos y creemos algo increíble juntos! 🚀</h3>
   <br/>
